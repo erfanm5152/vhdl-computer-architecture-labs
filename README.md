@@ -11,3 +11,7 @@ Nine architecture labs from the fourth semester at Amirkabir University of Techn
 - [Lab 7](lab7/) · RAM and ROM
 - [Lab 8](lab8/) · Divider
 - [Lab 9](lab9/) · Basic computer with CPU and RAM
+
+## Reading the simulation examples
+
+Each lab page explains its problem, design approach, and what to inspect in its waveform. The figures use the included stimulus and show observable interface behavior. The capture used temporary GHDL-compatible copies of the original benches for physical time suffixes. The divider page records the measured quotient discrepancy.
